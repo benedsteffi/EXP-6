@@ -72,7 +72,7 @@ Paste screenshots from the Virtual Lab showing the input voltage and frequency s
 
 ## OBSERVATION TABLE
 
-**Input voltage Vin = _10_____ V      Frequency f = __1000____ Hz      Null voltage = ______ V**
+**Input voltage Vin = _10_____ V      Frequency f = __1000____ Hz      Null voltage = ___0___ V**
 
 ### A. Positive displacement of core
 
